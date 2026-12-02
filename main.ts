@@ -1,3 +1,7 @@
+// Midnight Ember Toast — entry for The Midnight Toast Recipe Contest
+// (bounty u-carbon-forge-the-midnight-toast-recipe-contest-561c0226).
+// Writes the recipe text (UTF-8) to /output/entry.txt, creating the
+// directory when needed. No dependencies; requires Node 22+.
 import * as fs from "node:fs";
 import * as path from "node:path";
 
